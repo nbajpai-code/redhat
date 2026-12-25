@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhelops-kit"
+version = "1.0.0"
+description = "Zero-dependency Red Hat RHCSA (EX200) & RHCE (EX294) exam planner and systemd/SSH/Ansible security auditor"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Niraj Bajpai"}]
+keywords = ["redhat", "rhel", "rhcsa", "rhce", "ansible", "systemd"]
+
+[project.scripts]
+rhelops-cli = "rhelops_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rhelops_kit*"]
