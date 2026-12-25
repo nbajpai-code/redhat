@@ -7,11 +7,21 @@ from rhelops_kit.exam_planner import (
     evaluate_readiness,
     get_exam_blueprint,
 )
+from rhelops_kit.sys_auditor import (
+    AuditFinding,
+    HardeningReport,
+    audit_sshd_config,
+    audit_systemd_unit,
+)
 
 __all__ = [
     "__version__",
+    "AuditFinding",
     "DomainScore",
     "ExamReadinessReport",
+    "HardeningReport",
+    "audit_sshd_config",
+    "audit_systemd_unit",
     "evaluate_readiness",
     "get_exam_blueprint",
 ]
