@@ -1,5 +1,8 @@
 # Red Hat Certification Exams (RHCSA $500 & RHCE $500) Resources
 
+[![CI](https://github.com/nbajpai-code/redhat/actions/workflows/ci.yml/badge.svg)](https://github.com/nbajpai-code/redhat/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/nbajpai-code/redhat)](https://github.com/nbajpai-code/redhat/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
 Welcome to the comprehensive resource collection for Red Hat certification exams. This repository currently focuses on the core system administration and automation tracks.
 
 ## Supported Exams
